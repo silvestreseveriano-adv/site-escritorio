@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://silvestreseveriano.adv.br/sitemap.xml
